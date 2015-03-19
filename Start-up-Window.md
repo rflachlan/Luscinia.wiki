@@ -10,7 +10,7 @@ The + and - buttons in the lower right corner of the window allow you to add ext
 
 The details for how to log in to a particular database (or how to create a new database) vary according to whether you are using a Local  or a Networked database.
 
-# Local database
+## Local database
 
 With this option, all that is necessary to connect to a database is to choose the location of the database on your file system. “Database location:” lists the databases to which Luscinia already has the location.
 
@@ -25,7 +25,7 @@ There is also a button to "**Enable remote access**". Selecting this (and assign
 Username and password are generally safe to be left in their default settings (SA, blank) as long as the database is kept as a local database.
  
 
-# Networked database
+## Networked database
 
 ![Start-up screen](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/StartUpScreenN.png)
 ￼
