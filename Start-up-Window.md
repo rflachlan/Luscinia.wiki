@@ -1,4 +1,4 @@
-![Start-up screen](https://github.com/rflachlan/Luscinia/tree/master/Luscinia/images/StartUpScreen1.png)
+![Start-up screen](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/StartUpScreen1.png)
 
 The log-in window appears when you start Luscinia. It allows you to log-in to a specific database, and serves as a starting point for carrying out tasks using Luscinia.
 
@@ -27,7 +27,7 @@ Username and password are generally safe to be left in their default settings (S
 
 # Networked database
 
-![Start-up screen](https://github.com/rflachlan/Luscinia/tree/master/Luscinia/images/StartUpScreenN.png)
+![Start-up screen](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/StartUpScreenN.png)
 ￼
 Database location lists internet sites at which databases are to be found. Use the associated Find and -  buttons to add or remove locations from the list. The default entry for database locations is “localhost”, which means the computer on which Luscinia is now running. Otherwise, database locations are in the form of IP addresses.
 
