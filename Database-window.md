@@ -21,7 +21,7 @@ The **Remove** button removes individuals or songs from the database. If an indi
 
 The **Show Information** check box sets whether or not information about the selected item in the database is displayed on the right hand side of the window (see below).
 
-**Make Spectrogram** becomes clickable when a song is selected in the database. Clicking on it launches a [Spectrogram](Spectrogram window) for the song. All measurement of songs is carried out by clicking this button.
+**Make Spectrogram** becomes clickable when a song is selected in the database. Clicking on it launches a [Spectrograms](Spectrogram window) for the song. All measurement of songs is carried out by clicking this button.
 
 **Analyze** is the button through which all analysis, and export of data from the database occurs. Clicking on it launches the Analysis window.
 
