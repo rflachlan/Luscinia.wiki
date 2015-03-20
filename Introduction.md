@@ -5,11 +5,11 @@ On this website, you can find links to download Luscinia, as well as an online m
 
 Luscinia is free software, written in the Java language. It works on all major computing platforms.
 
-Download Luscinia from here
+Download Luscinia from the [Releases](https://github.com/rflachlan/Luscinia/releases) page.
 
-Project web page here
+Source is available from the [project site](https://github.com/rflachlan/Luscinia).
 
-What does Luscinia do?
+## What does Luscinia do?
 
 1) Archive your recordings in a database. Luscinia allows you to organise field recordings according to species, population, individual and location, and to keep essential metadata (e.g. recording equipment) associated with your recording. Databases are set up very easily (no additional downloads required) and can either be only accessed locally, or accessed over a network, so that multiple collaborators can contribute to the same project. Luscinia can use 
 
