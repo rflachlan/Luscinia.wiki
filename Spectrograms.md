@@ -8,7 +8,7 @@ The spectrogram window is divided into three parts. The upper part contains the 
 
 ## The Navigation Spectrogram
 
-The navigation spectrograph is a low resolution spectrograph of the entire signal. The pink rectangle indicates which region of the sound is currently displayed in the main spectrograph. If you click on the navigation spectrograph, the rectangle, and the focus of the main spectrograph moves to where you clicked. You can also “drag” the mouse inside the navigation spectrograph to set the limits of the main spectrograph - a handy way to zoom in and out in the time domain. Note that when you zoom in this way, you are not altering the frequency or time resolution of the FFT underlying the spectrograph: instead the image that is produced by the FFT is stretched or compressed to fit into the window (you can d the same thing using the zoom function).
+The navigation spectrograph is a low resolution spectrograph of the entire signal. The pink rectangle indicates which region of the sound is currently displayed in the main spectrograph. If you click on the navigation spectrograph, the rectangle, and the focus of the main spectrograph moves to where you clicked. You can also “drag” the mouse inside the navigation spectrograph to set the limits of the main spectrograph - a handy way to zoom in and out in the time domain. Note that when you zoom in this way, you are not altering the frequency or time resolution of the FFT underlying the spectrograph: instead the image that is produced by the FFT is stretched or compressed to fit into the window (you can d0 the same thing using the [time-zoom function](Settings)).
 
 The arrows to the left allow you to move screen-by-screen (>> and <<) or more slowly (< and >) through the spectrogram
 
@@ -35,12 +35,12 @@ As of this version of Luscinia, measurements should be made using the spectrogra
 
 The controls panel consists of five “tabbed panes” that contain all the parameters and settings for the spectrogram. These will be dealt with in turn in the following pages:
 
-"Controls"
-"Settings"
-"Measurements"
-"Parameters"
-"Records"
-“Appearance”
+"[Controls](Controls)"
+"[Settings](Settings)"
+"[Measurements](Measurements)"
+"[Parameters](Parameters)"
+"[Records](Records)"
+“[Appearance](Appearance)”
 
 
 
