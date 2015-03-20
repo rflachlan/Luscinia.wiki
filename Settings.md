@@ -1,4 +1,4 @@
-[Spectrogram settings](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SpectrogramSettings.png)
+![Spectrogram settings](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SpectrogramSettings.png)
 
 “Settings” contains the controls that determine the appearance of the spectrogram. 
 
