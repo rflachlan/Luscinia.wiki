@@ -1,6 +1,6 @@
 Welcome to the Luscinia wiki!
 
-Welcome to the website for Luscinia. Luscinia is software for archiving, measuring, and analysing bioacoustic data, with a particular slant for working with field recordings. 
+Luscinia is software for archiving, measuring, and analysing bioacoustic data, with a particular slant for working with field recordings. 
 On this website, you can find links to download Luscinia, as well as an online manual.
 
 Luscinia is free software, written in the Java language. It works on all major computing platforms.
