@@ -2,6 +2,8 @@
 
 ![SpectrogramEG](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SpectScreen.png)
 
+Spectrograms are created by pressing the **Make spectrogram** button within the [Database Window](Database window).
+
 Luscinia creates spectrograms using an FFT algorithm. Although you can also play and save sounds, and save your spectrogram as an image file, the main purpose of the spectrograph window is to measure sounds and store the measurements in the database.
 
 The spectrogram window is divided into three parts. The upper part contains the controls. The middle part contains the main spectrogram itself. The lower part contains a smaller "navigation spectrogram” of the entire sound.
