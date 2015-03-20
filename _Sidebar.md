@@ -1,4 +1,4 @@
-1. [Introduction](https://github.com/rflachlan/Luscinia/wiki)
+1. [Introduction](https://github.com/rflachlan/Luscinia/wiki/Introduction)
 
 2. [Installation](https://github.com/rflachlan/Luscinia/wiki/Installation)
 
@@ -19,4 +19,3 @@
    * [Appearance](Appearance)
 
    
-
