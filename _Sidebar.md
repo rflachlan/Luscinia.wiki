@@ -12,6 +12,18 @@
 
 5 [Spectrograms](https://github.com/rflachlan/Luscinia/wiki/Spectrograms)
 
-  [Controls](Controls)
+   [Controls](Controls)
+
+   [Settings](Settings)
+
+   [Measurements](Measurements)
+
+   [Parameters](Parameters)
+
+   [Records](Records)
+
+   [Appearance](Appearance)
+
+   
 
 
