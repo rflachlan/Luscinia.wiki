@@ -8,7 +8,7 @@
 
 **Save image** allows you to save the main spectrogram as an image file (.png format currently). 
 
-The next column contains self-explanatory controls for playing back the sound from within Luscinia:
+The next column contains self-explanatory controls for playing back the sound from within Luscinia:   
 **Play all** plays the whole file.   
 **Play screen** plays the part of the file visible on the main spectrograph window.   
 **Stop** stops playback 
