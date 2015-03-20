@@ -100,3 +100,66 @@ When you have measured a set of songs from a number of individuals, you will pro
 
 ![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/WholeDBMeasured.png)
 
+To start an Analysis, click on the **Analyze** button within the **Database window**.
+
+## 1. Selecting Songs To Analyse
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/AddingSoundsForAnalysis.png)
+
+Clicking the **Analyze** button will open an Analysis window. The first step of an analysis is to select a set of songs to analyse. On the right, there is a view of the database Individuals and Songs. Highlight songs you wish to analyse (using the shift-click method to highlight a range of contiguous songs within the databse), and then click **Add Sound** to add them to the list on the left-hand side of the window. Then click on **Next Step** to continue.
+
+## 2. Choosing An Analysis Type.
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/AnalysisType.png)
+
+Luscinia provides a wide range of different types of analyses, including exporting acoustic measurements to a spreadsheet, setting up a visual comparison framework and multivariate comparison of songs. The most powerful and best-supported method, however, is its implementation of the Dynamic Time Warping algorithm - a method to align and compare time series. Again, click on **Next Step** to continue.
+
+## 3. Setting DTW Parameters
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/DTWSettings.png)
+
+The dynamic time warping implementation is flexible with a wide range of options. The most critical point is that you can choose which parameters you wish to analyse based on your knowledge of your system. The parameters shown in this image have been shown to work particularly well for chaffinches and other species without much harmonic complexity. Again, click on **Next Step** to continue. This will start the DTW analysis, which may take a few seconds to several hours depending on your sample size and computer (on my laptop, this analysis of 872 syllables took around 7 secs). The output of this analysis is a dissimilarity matrix, containing the measured dissimilarity, according to the DTW, between each pair of syllables in the dataset (nearly 400,000 comparisons).
+
+## 4. Choosing Statistical Analyses
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/StatisticsOptions.png)
+
+Luscinia offers a wide range of different statistical analyses, from syntactical analysis to k-medoids cluster analysis. Analyses can also be carried out at different levels, from Elements to Songs. Again, click on **Next Step** to continue. This will start the various analyses, which tend to take somewhat longer to run than the DTW comparison (around 35 secs in this case).
+
+## 5. Dissimilarity Matrix Display
+ 
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SyllableMatrix.png)
+
+The simplest output is simply a plot of the dissimilarity matrix. Each cell in this graph represents a syllable-syllable DTW comparison. White represents dissimilar syllables, and black similar syllables. Note how the diagonal is all black: these represent self-comparisons. You can click on individual cells to see a sketch of the syllable spectrogram to the right. Also note the options to **Save Image** and **Export Data** at the top of the window. These allow you to save the image to an image file for presentations, and to export the data within the matrix to a spreadsheet format respectively. These two options are present for all analysis options.
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SongMatrix.png)
+
+We can't see very much detail in the syllable dissimilarity matrix because there are too many syllables! We can see a little more structure in the song dissimilarity matrix. Here, we can see possible cases of song sharing between different songs.
+
+## 6. Multidimensional Scaling
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SyllableMDS.png)
+
+Luscinia carries out a non-metric multidimensional scaling analysis of the dissimilarity matrix in order to ordinate the syllables into a Euclidean space, which can then be plotted. In this space, nearby points are more similar in structure. Points can be labeled in different ways, such as (as shown here) their position within the song. By clicking on individual points in the MDS plot, an example spectrogram is shown to the right, but also, the trajectory of syllables throughout that song can be plotted in the graph.
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SongMDS.png)
+
+Here is the MDS plot for songs. You can click and drag to highlight a range of different syllables and Luscinia will plot the corresponding spectrogram sketches to the right. Note how in this case, all these nearby points have very similar song structure.
+
+##7. Dendrograms
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SyllableDendrogram.png)
+
+Luscinia can calculate dendrograms using different methods (UPGMA, Wards method etc). Again, the resulting dendrograms are interactive. If you click on nodes in the dendrogram, spectrogram sketches of all units (syllables in this case) subtending that node are displayed to the right of the dendrogram.
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SongDendrogram.png)
+
+At the top of the dendrogram, there are graphs showing various cluster validation metrics. A peak in the red line (Global Silhouette Index) indicates that clusters at that depth in the dendrogram are well-separated and distinct. In this case, a peak at about 25 songs correctly represents the division of songs into 'song-types'. You can also zoom into large dendrograms to get a better sense of the global structure of the database, using the slider at the top of the window:
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/SongDendrogram2.png)
+
+##8. Geographic Analysis
+
+![Start-up window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/GeographicVariation.png)
+
+Many bioacoustic analyses concern how vocalizations vary geographically. Because Luscinia allows users to add location metadata to individuals, it can calculate how patterns of song sharing vary over distance. Simply add in the number of song-type categories, and a graph of song sharing versus geographic distance between individuals is displayed, along with a jackknifed estimate of confidence limits.
