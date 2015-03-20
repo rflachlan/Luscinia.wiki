@@ -1,0 +1,1 @@
+The Editor Spectrogram View is for processing song recordings.
