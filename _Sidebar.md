@@ -11,4 +11,6 @@
    [Individual details](https://github.com/rflachlan/Luscinia/wiki/Individual-details)
 
 5 [Spectrograms](https://github.com/rflachlan/Luscinia/wiki/Spectrograms)
+  [Controls](/Measurements)
+
 
