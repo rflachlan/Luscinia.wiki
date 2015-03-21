@@ -1,4 +1,4 @@
-The **Analysis Window**, is launched from the [Database Window](Database-window) using the **Analysis** button.  It launches the program into its suite of analysis tools. Analysis is carried out in a ‘wizard’-style interface, where you are guided from one step to the next. Your progress is shown by the presence of tabs at the top of the window. The **Next step** button moves you to the next step of analysis.
+Running analyses in Luscinia begins with launching the **Analysis Window** from the [Database Window](Database-window), using the **Analysis** button.  Analyses are carried out in a ‘wizard’-style interface, where you are guided from one step to the next. Your progress is shown by the presence of tabs at the top of the window. The **Next step** button moves you to the next step of analysis.
 
 ![Analysis Window](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/AddingSoundsForAnalysis.png)
 
