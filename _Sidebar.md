@@ -20,4 +20,12 @@
    * [Records](Records)   
    * [Appearance](Appearance)
 
-   
+8. [Sound Editor Mode](Sound_Editor_Mode)
+
+9. [Analysis](Analysis)
+   * [Simple Comparison Scheme](Simple-Comparison-Scheme)
+   * [Complex Comparison Scheme](Complex-Comparison-Scheme)
+   * [Dynamic Time-Warping Analysis](Dynamic-Time-Warping-Analysis)
+   * [Multivariate Parameter Analysis](Multivariate-Parameter-Analysis)
+   * [Visual Inspection Analysis](Visual-Inspection-Analysis)
+   * [Parameter Export](Parameter-Export)
