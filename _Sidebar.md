@@ -4,6 +4,8 @@
 
 3. [Step-By-Step](Step-by-Step-Guide)
 
+4. [Publications using Luscinia](Publications-using-Luscinia)
+
 4. [Start-up window](https://github.com/rflachlan/Luscinia/wiki/Start-up-Window)
 
 5. [Database window](https://github.com/rflachlan/Luscinia/wiki/Database-window)  
