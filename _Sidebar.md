@@ -6,13 +6,13 @@
 
 4. [Publications using Luscinia](Publications-using-Luscinia)
 
-4. [Start-up window](https://github.com/rflachlan/Luscinia/wiki/Start-up-Window)
+5. [Start-up window](https://github.com/rflachlan/Luscinia/wiki/Start-up-Window)
 
-5. [Database window](https://github.com/rflachlan/Luscinia/wiki/Database-window)  
+6. [Database window](https://github.com/rflachlan/Luscinia/wiki/Database-window)  
    * [Song details](https://github.com/rflachlan/Luscinia/wiki/Song-details)   
    * [Individual details](https://github.com/rflachlan/Luscinia/wiki/Individual-details)
 
-6. [Spectrograms](https://github.com/rflachlan/Luscinia/wiki/Spectrograms)   
+7. [Spectrograms](https://github.com/rflachlan/Luscinia/wiki/Spectrograms)   
    * [Controls](Controls)   
    * [Settings](Settings)   
    * [Measurements](Measurements)   
