@@ -1,0 +1,56 @@
+![DTW options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/DTWSettings.png)
+
+The **Dynamic Time Warping** settings panel is reached by choosing **Computer comparison by dynamic time warping** from the [Analysis Type](Analysis) panel.
+
+A common task in bioacoustic studies is to compare signals. The underlying question may be “are these two signals the same or are they different?” Alternatively, it may be more general: “how different are these two signals?” Computational comparison allows these questions to be answered for large datasets in a repeatable way. The limitations of computational comparisons are perhaps less obvious than the benefits. Vocal signals are time series. There is no objectively ‘best’ way to decide how to align them (e.g. how to penalize stretching or compression of a signal), nor how to select how to weight different acoustic features. 
+
+Dynamic time warping (DTW) uses a simple dynamic programming technique to search for an optimal alignment of two signals. The algorithm then calculates a dissimilarity score between two signals based on provided features along this alignment. This is an established algorithm that works reasonably well over a wide-range of conditions. The implementation used in Luscinia has been further optimised in several important ways that allows DTW to work reliably for many signals:
+
+1) by using interpolation between points to optimize scores for rapidly modulated signals.
+2) by including **Time** as one of the acoustic features, allowing for flexible comparison of signals that vary in length.
+3) by allowing "break-points" between elements in the time series. This allows syllables with different numbers of elements to be compared reliably.
+4) by allowing flexible normalisation, in which both the sample standard deviation, and user-determined weighting of acoustic features are combined.
+
+The user must decide which acoustic features to use in the analysis. These options are shown in the left panel above, and generally correspond to the features measured for every element in the [Spectrogram](Spectrograms) (see the [Parameters](Parameters) window for more details). Note that these features refer to vectors of measurements, not single points. ‘Peak frequency’, for example, refers to the peak frequency at each time point in an element, not the overall peak frequency of the element. 
+
+In addition to the standard 15 features, several others are apparent: **Relative position** scales time within each element on a 0-1 scale (equivalent to making each element equal in length). **Gap between elements** uses the length of the gap before the element as a feature (it remains constant throughout the element). **PF norm** (et seq) encodes peak frequency, but normalised within the element. In some cases, you are _only_ interested in frequency modulation within the element, not between elements. In that case, use this option. **Upper and lower cut-off** are additional features that set minimum and maximum values for dissimilarity between pairs of elements. Occasionally this helps with examining patterns of song or syllable sharing.
+
+The choice of which features to use is not an objective one, at this stage of our scientific knowledge. Ultimately, it would be better to base this decision on our knowledge of signal perception or production. Nevertheless it seems safe to say that any comparison should probably include **Time** and a **Frequency** measure (which frequency measure to use depends on the signal. Peak frequency is very different from fundamental frequency in harmonically structured signals like zebra finch songs.) Measures of frequency change are also likely to be broadly informative, and may even replace absolute frequency in certain situations. They provide more information about the form of an element. While the frequency measures can be regarded as akin to ‘Absolute pitch’, the frequency change measures are more related to ‘Relative pitch’.
+
+The use of the other feature, such as measures of noisiness and broad-bandedness (Wiener Entropy, Harmonicity and Bandwidth), or vibrato still depends on the intuition of the experimenter. One system is to rely on variation in the database. If there is little variation in noisiness, then it is better not to use those features in the analysis.
+
+In the Luscinia DTW analysis, each feature, other than **Time**, is normalized according to two factors: the standard deviation of that feature over the whole dataset, and the user-determined weighting of the feature in the text box next to the feature's name. If this weighting is set at 0, then that feature is ignored. In general, I recommend that most features should be set to 0 for a particular analysis. If two features are both set to the same value >0 (e.g. 1), that means that, after normalising based on their standard deviation, they will be weighted equally in the comparison.
+
+For **Time**, normalisation is a little different. In addition to population-wide standard deviation, the algorithm also calculates pairwise standard deviation. The **SD Ratio** parameter determines how to weight these two standard deviations. If it is set to 1, then only the pairwise sd is used, if it is set to 0, then only the population-wide standard deviation is used. If element or syllable lengths vary widely in their length, then I recommend using an **SD Ratio** of 1. In this case, differences in length between, for example 10 and 20ms will be weighted equally to differences between 100 and 200ms. In general, the trade-off for using this alternative method of weighting **Time** is that it should be weighted higher than other parameters (I typically set the **Time** weighting to between 3 and 10, and the other parameters to 1).
+
+The right hand side of the panel has a list of parameters, in addition to **SD Ratio**:
+
+**Compression factor**: sets how much elements are compressed. If it is set to 1, the data used by the DTW are the measurements at each time step in the spectrogram. If it is 0.25 (for example), the algorithm divides the element length by 4, and averages four measurement points at a time to generate the input data for the DTW.
+
+**Minimum element length**: sets a limit to compression. If compression leads to an element shorter than this number of points, then the element length is set to this length instead (if the element was in the first place shorter than the Minimum element length, it is left intact). Note that ‘length’ here means the number of measurement points, not length in terms of time.
+
+These two parameters effect both the speed and the outcome of the comparison. Setting a **Compression factor** <1 can damp some of the noise in measurements, and is a good idea if signals are noisy.
+
+The two parameters can be combined in some interesting ways. One "recipe" that I have found useful is to set **Compression factor** to 0.001 and **Minimum element length** to 10. In this case, as long as all Elements are <1sec long, they will all be characterised by 10 evenly-spaced points.
+
+**Syllable repetition weighting**: many phrases consist of syllables repeated a number of times. The number of repetitions is not normally taken into account in the DTW analysis. By setting this parameter >0, it is. The absolute difference in the log of number of syllable repetitions, for each pair of syllables, is calculated. It is normalized by the standard deviation of log syllable repetitions, the standard deviation of syllable dissimilarities calculated by the DTW, and this weighting parameter. Then it is added to the syllable dissimilarities.
+
+**Cost for stitching syllables**: if syllable dissimilarities are calculated both by both syllable stitching AND by element to element calculation (see Syllable comparison method below), this parameter, normalized by standard deviation is added to the stitched syllable dissimilarities, before the two measures are combined.
+
+**Cost for alignment error**: if syllable dissimilarities are calculated by Individual elements (see Syllable comparison method below), this parameter weights the penalty applied when two syllables do not have the same number of elements, or if the optimal alignment of elements in the two syllables involves a shift in order (e.g. the first element in syllable A best matches with the second element in syllable B and so on). The value is relative to the standard deviation in element dissimilarity scores.
+
+**Weight by relative amplitude**: this weights the DTW score by giving more weight to louder parts of the element. This is useful especially when measurements are less precise for quiet parts of the signal.
+
+**Log transform frequencies**: this takes the logarithm of frequency features before carrying out the DTW analysis. Models of vertebrate sound perception tend to find that perception of frequencies is approximately logarithmic. 
+
+**Syllable comparison method**: Three options are available: **Individual elements**, **Stitch elements**, and **Both**.   
+With **Individual elements**, the DTW dissimilarities between the pairs of elements in two syllables are combined to create an overall dissimilarity score. This method has the advantage of weighting each element equally in the comparison, but involves setting an alignment error penalty (above). It works best when elements are unambiguously defined (e.g., if there is always a clear gap between elements). In many cases, however, elements are clearly separated in one rendition of a syllable, but not in another rendition of the syllable. In this case, very similar syllables can be scored as being very different using this method. 
+The **Stitch syllables** method solves this problem by first ‘stitching’ together the elements within a syllable and then carrying out one DTW comparison for the whole syllable (making the entire syllable one long element). If there are gaps between elements, this is reflected in the DTW if the parameter **Time** is selected. For example, the end of one element and the beginning of the next might produce time parameter scores as follows:
+
+…78, 79, 80, 81, 81, 101, 102, 103, 104, 105, 106…
+
+Syllable stitching therefore effectively deals with segmenting errors. On the other hand, it weights long elements as more important in the comparison. This can lead to errors when a short element is deleted or inserted into an element. Two syllables that appear quite different to the eye may still be ranked as quite similar under the stitch syllables method. One solution to this problem, if it arises, is to set Compression factor quite low (e.g. 0.1), and Minimum element length quite high (e.g. at the same average length as the shorter elements in the data set).
+
+Note that if you select the **Stitch syllables** method, you cannot carry out statistical analyses at the **Element** level.
+
+**Both** uses both the *Individual element** and **Syllable stitching** methods, and uses the **Cost for stitching** parameter to penalise the **Syllable stitching** method. In general, this method is not advised because it adds considerable complexity to the comparison without any great benefits.
