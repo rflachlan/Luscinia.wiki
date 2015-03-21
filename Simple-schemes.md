@@ -1,6 +1,6 @@
 ![Simple analysis](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/AddingSoundsForAnalysis.png)
 
-The default type of analysis, which appears when you click **Analysis** in the [Database window](Database_window) is a **Simple Analysis Scheme**. In this scheme, a list of songs are loaded, and each elements in each song is compared with each other.
+The default type of analysis, which appears when you click **Analysis** in the [Database window](Database-window) is a **Simple Analysis Scheme**. In this scheme, a list of songs are loaded, and each elements in each song is compared with each other.
 
 On the right-hand side of the window is a panel containing a view of the database you are logged-in to. This is very much the same as the view found in the Database window: it displays individuals, and hierarchically arranged under them, the sounds that have been recorded form them. You can expand and collapse the tree using the Expand Tree button to the right of the panel. Analyses are started by selecting sounds from this view.
 
