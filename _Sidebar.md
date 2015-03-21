@@ -23,8 +23,8 @@
 8. [Sound Editor Mode](Sound_Editor_Mode)
 
 9. [Analysis](Analysis)
-   * [Simple Comparison Scheme](Simple-Comparison-Scheme)
-   * [Complex Comparison Scheme](Complex-Comparison-Scheme)
+   * [Simple Comparisons](Simple-schemes)
+   * [Complex Comparisons](Complex-schemes)
    * [Dynamic Time-Warping Analysis](Dynamic-Time-Warping-Analysis)
    * [Multivariate Parameter Analysis](Multivariate-Parameter-Analysis)
    * [Visual Inspection Analysis](Visual-Inspection-Analysis)
