@@ -74,7 +74,7 @@ _Rivera-Gutierrez et al. examined the diversity of great tit songs between popul
 
 _Prather et al. examined neuophysiological responses in adult swamp sparrows. As part of that they compared playback songs, and used DTW in Luscinia as a method to compare songs._
 
-**6) Verzijden, M.N., van Heusden, J., Bouton, N., Witte, F., ten Cate, C., Slabbekoorn, H.** 2010. Sounds of male Lake Victoria cichclids vary within and between species and affect female mate preferences, Behavioral Ecology 21: 548-555. http://dx.doi.org/10.1093/beheco/arq018
+**6) Verzijden, M.N., van Heusden, J., Bouton, N., Witte, F., ten Cate, C., Slabbekoorn, H.** 2010. Sounds of male Lake Victoria cichlids vary within and between species and affect female mate preferences, Behavioral Ecology 21: 548-555. http://dx.doi.org/10.1093/beheco/arq018
 
 _Verzijden et al. recorded sounds of cichlid fish and used Luscinia to analyse within and between species variation in acoustic peak frequency parameters._
 
