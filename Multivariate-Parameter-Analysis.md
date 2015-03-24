@@ -9,7 +9,7 @@ The parameters are laid out in a table, with columns representing the type of st
 To compare these parameters, Luscinia first standardises them by the sample standard deviation. Then, the Euclidean distance is calculated between each pair of **Elements** across the different parameters that were selected. This generates a dissimilarity matrix, which is then ordinated using Principal Coordinates Analysis.
 
 Luscinia provides three further options to fine tune the analysis:   
-1.  **Normalize per row". If this option is selected, Luscinia will weight each of the acoustic features equally. For example, if 5 **Peak frequency** parameters were selected, they will each be weighted at 0.2, and if **Time** is selected, that will be weighted at 1. In this way "**Peak frequency**" and "**Time**" will play approximately equal roles in the overall comparison.   
+1.  **Normalize per row**. If this option is selected, Luscinia will weight each of the acoustic features equally. For example, if 5 **Peak frequency** parameters were selected, they will each be weighted at 0.2, and if **Time** is selected, that will be weighted at 1. In this way "**Peak frequency**" and "**Time**" will play approximately equal roles in the overall comparison.   
 2.  **Log-transform Frequencies**. Frequencies are generally thought to be perceived on an approximately logarithmic scale. Selecting this option log-transforms frequencies before analysis.   
 3.  **Log-transform Time**. Time is also thought to be (at least sometimes) perceived on an approximately logarithmic scale. Selecting this option log-transforms the length of the Elements before analysis.
 
