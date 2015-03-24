@@ -1,6 +1,16 @@
 Although computational techniques for sound comparison (such as the [Dynamic Time Warping](Dynamic-Time-Warping-Analysis) in Luscinia) are growing ever more sophisticated and powerful, there are often good reasons to investigate human perception of either spectrograms or sounds. Luscinia provides a way to set-up comparisons using either Visual or Auditory Inspection, using its database-oriented nature to keep the responses of multiple participants organised.
 
-This option is started by choosing the "Comparisons by Inspection" radio button in the [Comparison type](Analysis) panel. After this, the user is first presented with a choice to either **Carry out analysis** or to **Analyze saved results** (which downloads the results to a spreadsheet format).
+This option is started by choosing the "Comparisons by Inspection" radio button in the [Comparison type](Analysis) panel. 
+
+![Inspect1](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/InspectParam1.png)
+
+After this, the user is first presented with a number of options:   
+**Randomize order** which randomises the sequence in which pairs of stimuli are presented.
+**Compare using spectrograms** enables **Visual Inspection** of spectrograms
+**Compare using sound playback** enables **Auditory Inspection** via playback of sounds
+**Fit signal in window** compresses spectrograms to fit entirely within the screen width (rather than requiring scrolling)
+
+Then the user can select **Carry out analysis** or to **Analyze saved results** (which downloads the results to a spreadsheet format).
 
 ![Inspect2](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/InspectParam2.png)
 
@@ -26,9 +36,16 @@ There are also controls for playing back sounds of the two Sounds, at various sp
 
 In this case, the experimenter has previously set up a structured [Complex Comparison Scheme](Complex-Schemes). In this case, only certain combinations of Sounds are compared (e.g. tutors with tutees in a song-learning experiment). The user's task is to assess the similarity between just the selected pairs of Sounds or their components on a quantitative scale.
 
-This option offers considerably more flexibility than the **Simple Comparison** and has a set of options to choose from before beginning comparison (obviously this should not vary within an experiment!). 
+This option offers considerably more flexibility than the **Simple Comparison** and has a wider set of options to choose from before beginning comparison (obviously this should not vary within an experiment!). 
 
-![Inspect1](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/InspectParam1.png)
+![Inspect3](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/InspectParam3.png)
 
-In this panel, the experimenter can select:   
-**Randomize order** which
+In addition to the options present for a **Simple Comparison**, the user can select:
+
+**Compare by Syllable** which requires users to compare songs at the level of individual top-level syllables within the Song.
+**Compare by Song** which requires users to judge overall song similarity.
+**Number of levels of similarity** allows different scales of similarity. For example, if it is set to 10, similarity is scored on a 1-10 scale.
+
+![Complex Inspection](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/ComplexInspect.png)
+
+When a user starts comparing, pairs of spectrograms are displayed, just as for the **Simple Inspection**, but the choices available to the user, in the top-left corner of the panel are different. First, the user can navigate through the comparison using the **Previous**, **Next** and **Finish** buttons. There are separate drop-down lists to score overall **Song Similarity**, and **Syllable Similarity**. In the latter case, the user is prompted to note which syllable in Spectrogram 2 is most similar to the relevant syllable in Spectrogram 1.
