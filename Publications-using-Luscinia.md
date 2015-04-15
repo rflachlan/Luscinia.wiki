@@ -1,3 +1,9 @@
+Please let me know if I've left a paper out from the list!
+
+**26) Schwabl, H., Dowling, J., Baldassarre, D.T., Gahr, M., Lindsay, W.R., Webster, M.S.** 2015, Variation in song system anatomy and androgen levels does not correspond to song characteristics in a tropical songbird. Animal Behaviour. http://dx.doi.org/10.1016/j.anbehav.2015.03.006
+
+_Schwabl et al used Luscinia to measure parameters of note structure of red-backed fairy wrens. They found no difference between different phenotypes, song structure and brain (HVC and RA) structure._
+
 **25) Riebel, K., Lachlan, R.F., Slater, P.J.B.** 2015, Learning and cultural transmission in chaffinch song. Advances in the Study of Behavior. http://dx.doi.org/10.1016/bs.asb.2015.01.001
 
 _Riebel et al. used Luscinia to cluster chaffinch songs from a pan-Western-European survey into types in order to examine diversity over large distances._
