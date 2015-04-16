@@ -25,7 +25,7 @@
 9. [Analysis](Analysis)
    * [Simple Comparisons](Simple-schemes)
    * [Complex Comparisons](Complex-schemes)
-   * [Dynamic Time-Warping Analysis](Dynamic-Time-Warping-Analysis)
+   * [Time-Warping Analysis](Time-Warping-Analysis)
    * [Multivariate Parameter Analysis](Multivariate-Parameter-Analysis)
    * [Comparison by Inspection](Inspection-Analysis)
    * [Parameter Export](Parameter-Export)
