@@ -1,4 +1,4 @@
-![DTW options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/TimeWarpintOptions.png)
+![DTW options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/TimeWarpingOptions.png)
 
 The **Time Warping** settings panel is reached by choosing **Computer comparison by dynamic time warping** from the [Analysis Type](Analysis) panel.
 
@@ -35,13 +35,23 @@ The two parameters can be combined in some interesting ways. One "recipe" that I
 
 **Syllable repetition weighting**: many phrases consist of syllables repeated a number of times. The number of repetitions is not normally taken into account in the DTW analysis. By setting this parameter >0, it is. The absolute difference in the log of number of syllable repetitions, for each pair of syllables, is calculated. It is normalized by the standard deviation of log syllable repetitions, the standard deviation of syllable dissimilarities calculated by the DTW, and this weighting parameter. Then it is added to the syllable dissimilarities.
 
+**Maximum warp (%)**: a common limitation on time-warping algorithms is to limit the amount of warp allowed - so that any alignment is restricted to a belt around the direct linear relationship between the two signals. Luscinia allows you to set such a maximum warp. The value is scaled as a percentage of the number of data points of the longer signal. 
+
 **Cost for stitching syllables**: if syllable dissimilarities are calculated both by both syllable stitching AND by element to element calculation (see Syllable comparison method below), this parameter, normalized by standard deviation is added to the stitched syllable dissimilarities, before the two measures are combined.
 
 **Cost for alignment error**: if syllable dissimilarities are calculated by Individual elements (see Syllable comparison method below), this parameter weights the penalty applied when two syllables do not have the same number of elements, or if the optimal alignment of elements in the two syllables involves a shift in order (e.g. the first element in syllable A best matches with the second element in syllable B and so on). The value is relative to the standard deviation in element dissimilarity scores.
 
 **Weight by relative amplitude**: this weights the DTW score by giving more weight to louder parts of the element. This is useful especially when measurements are less precise for quiet parts of the signal.
 
-**Log transform frequencies**: this takes the logarithm of frequency features before carrying out the DTW analysis. Models of vertebrate sound perception tend to find that perception of frequencies is approximately logarithmic. 
+**Log transform frequencies**: this takes the logarithm of frequency features before carrying out the DTW analysis. Models of vertebrate sound perception tend to find that perception of frequencies is approximately logarithmic.
+
+**Weight features with SDs**: if selected (default), the algorithm will use a combination of user-inputted weightings (above) and sample-wide standard deviations. In some cases (e.g. if you want to run several analyses on different data-sets, with identical settings), you might not want to use sample-wide standard deviations. If you deselect this, only user-inputted values are used to normalise features.
+
+**Interpolate in DTW**: if selected (default), the algorithm will make a linear interpolation and compare points in one signal to point-point segments in the other. This tends to produce better results, especially if a low **Compression factor** is chosen, or if there is rapid change in acoustic features between points. If you deselect this, a standard point-to-point dissimilarity comparison is made.
+
+**Dynamic warping**: if selected (default), the algorithm will use a dynamic algorithm to align the two signals. This algorithm traces the best local trajectory through the signal. If deselected, the algorithm will instead use a linear warping - essentially carrying out a linear regression through the matrix of point-segment dissimilarities. This linear compar88ison is similar in style to the algorithm employed by Sound Analysis Pro. 
+
+**Alignment Points**: if **Time** is selected as one of the features, a problem arises about how to initially align the time points of two signals. Should they be aligned by so that their initial time-points match? Or should their final, or central (median) time-points be aligned to match instead? Alternatively, all three alignments could be made, and the best overall match made, or even five alignment points (selecting the 25% and 75% percentiles to match in addition). Luscinia allows each of these different options to be selected. 
 
 **Syllable comparison method**: Three options are available: **Individual elements**, **Stitch elements**, and **Both**.   
 With **Individual elements**, the DTW dissimilarities between the pairs of elements in two syllables are combined to create an overall dissimilarity score. This method has the advantage of weighting each element equally in the comparison, but involves setting an alignment error penalty (above). It works best when elements are unambiguously defined (e.g., if there is always a clear gap between elements). In many cases, however, elements are clearly separated in one rendition of a syllable, but not in another rendition of the syllable. In this case, very similar syllables can be scored as being very different using this method. 
