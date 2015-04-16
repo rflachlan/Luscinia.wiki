@@ -1,6 +1,6 @@
-![DTW options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/DTWSettings.png)
+![DTW options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/TimeWarpintOptions.png)
 
-The **Dynamic Time Warping** settings panel is reached by choosing **Computer comparison by dynamic time warping** from the [Analysis Type](Analysis) panel.
+The **Time Warping** settings panel is reached by choosing **Computer comparison by dynamic time warping** from the [Analysis Type](Analysis) panel.
 
 A common task in bioacoustic studies is to compare signals. The underlying question may be “are these two signals the same or are they different?” Alternatively, it may be more general: “how different are these two signals?” Computational comparison allows these questions to be answered for large datasets in a repeatable way. The limitations of computational comparisons are perhaps less obvious than the benefits. Vocal signals are time series. There is no objectively ‘best’ way to decide how to align them (e.g. how to penalize stretching or compression of a signal), nor how to select how to weight different acoustic features. 
 
