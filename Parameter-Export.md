@@ -1,11 +1,12 @@
 **Parameter output** allows spectrogram measurements to be saved to spreadsheet format. There are two types of output: **Statistics**, which allows the user to only extract summary statistics (mean, max, min, etc) of **Elements** and **Syllables**, and **Element measures**, which outputs a contour of acoustic measures for further processing. These two options are selected between using a tab on the left hand side of the window.
 
-[Parameter Output 1](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/ParExport1.png)
+![Par Output 1](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/ParExport1.png)
+
 
 The **Statistics** option offers three options for hierarchical levels of analysis. **Uncompressed element measures** exports measures for each individual **Element** in the data-set. **Compress element measures within phrase** gets mean, max or min values for each **Element** within a phrase. A phrase is defined as a number of repetitions of a **Syllable**, consisting of several **Elements**. The **Compress element measures...** option first extracts an overall value for the first **Element** within each **Syllable** in the phrase, and then the second, and so on. So for a phrase consisting of 7 syllables, each with 3 elements, this option will output 3 measurements - one for each of the elements, and each averaged over all 7 syllables. **Compress syllable measures** goes a step further, and calculates measures for an entire syllable.
 
 Underneath these three options are three boxes. The first box offers a number of straightforward measures (some of which are metadata belonging to the **Song** as a whole, rather than **Elements** or **Syllables**). The second box allows the user to select a range of acoustic measures to output. It is subdivided into two parts: on the left, the user can select the desired statistics to be calculated, and on the right, the acoustic parameters for which those statistics are to be calculated (see [Parameters](Parameters) for more details). The right box provides options for outputting various syllable-related temporal and organisational parameters. 
 
-![https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/ParExport2.png](Par Output 2)
+![Par Output 2](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/ParExport2.png)
 
 The **Element output** option similarly provides users with a list of [Parameters](Parameters) to choose between. For each selected **Parameter** a contour of how this parameter varies throughout each selected **Element** will be output to spreadsheet format. On the right, the user can either select **Use every time bin**, which will export one value for each **Parameter** for each time bin a measurement was made for, or alternatively, select a **Number of points per element**, which will instead a fixed number of points per **Element**, using linear interpolation. 
