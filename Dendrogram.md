@@ -4,7 +4,7 @@ In the [Statistics](Statistics) screen, the user can select one of five differen
 
 Luscinia produces a dendrogram view of the clustering:
 
-![Dendrogram view](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/DendrogramScreen.png)
+![Dendrogram view](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/DendrogramScreen2.png)
 
 In this view, the dendrogram is displayed in the main window (you may need to scroll to view every tip). The dendrogram is interactive. If one clicks on the tree, the nearest node is highlighted, and spectrogram sketches of the selected units are displayed to the right of the window.
 
