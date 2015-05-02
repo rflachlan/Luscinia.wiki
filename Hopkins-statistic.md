@@ -1,0 +1,7 @@
+**Hopkins statistic** is a measure of clustering tendency. The dissimilarity to the k-nearest neighbour in the data-set is compared to a set of simulated data-sets drawn from a random distribution with the same standard deviation as the original data-set. The statistic is calculated as the mean k-nearest neighbour distance in the real data-set divided by the sum of the mean k-nearest neighbour distances in the real and across all the simulated data-sets. A value greater than 0.5 indicates clustered data.
+
+In the Luscinia implementation, users can select several parameters for the analysis:
+
+* The number of resamples drawn from the distribution.
+* The k-th nearest neighbour over which dissimilarity is measured. The choice of this value influences the type of information the test produces. If set at 1 or at a small value, the test may reflect (for example) clustering due to song learning in the population. If set at a high value, it may reflect instead broad clusters into different signal categories.
+* The probability distribution used to generate the simulated data. (Multivariate) Normal and Uniform distributions are currently available. The former tends to be more conservative in general.
