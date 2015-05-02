@@ -10,5 +10,5 @@ Repertoire similarity is currently calculated using the Jaccard Index only: the 
 
 By default, the hierarchical clustering solution with the highest Silhouette Index will be selected to provide the overall number of categories. But the user can also select the **Number of categories** manually. The algorithm will then calculate the Jaccard Index between individuals on the basis of this categorization.
 
-The analysis plots the mean Jaccard Index for each of the distance categories. 
+The analysis plots the mean Jaccard Index for each of the distance categories, plus an estimate of the 95% confidence interval around the mean. This is calculated by a delete-half jackknife method, recalculating the mean Jaccard Index 10000 times, having removed a randomly selected half of the individuals each time.
 
