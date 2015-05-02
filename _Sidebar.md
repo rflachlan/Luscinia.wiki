@@ -37,6 +37,7 @@
    * [Non-Metric MDS](NMDS)
    * [Geographic Analysis](Geographic-analysis)
    * [Hopkins Statistic](Hopkins-statistic)
+   * [MRPP](MRPP)
    * [Multivariate Dispersion](Multivariate-dispersion)
    * [Distance/Nearest Neighbour](Distance-nearest-neighbour)
    * [K-Medoids Clustering](K-Medoids)
