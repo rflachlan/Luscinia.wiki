@@ -1,4 +1,4 @@
-*MRPP* (Multivariate Response Permutation Procedure) tests for differences in the means between groups, based on dissimilarity matrices. In this context, it allows for tests between the means of different groups within an analysis (species, populations, individuals).
+**MRPP** (Multivariate Response Permutation Procedure) tests for differences in the means between groups, based on dissimilarity matrices. In this context, it allows for tests between the means of different groups within an analysis (species, populations, individuals).
 
 There are several user options for the analysis:
 
