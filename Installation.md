@@ -3,9 +3,12 @@ Luscinia has been tested on Windows and Mac platforms, but should also work on a
 
 Installing Luscinia
 Luscinia is written in the Java programming language and requires a “Java Runtime Environment” (JRE), a program that interprets java code for that particular platform (you need at least version 1.7, and preferably the most recent version). The JRE can be downloaded for free from www.java.com .
-Once the JRE is installed, installing Luscinia is extremely simple.
+Once the JRE is installed, installing Luscinia is extremely simple:
 
-On Macs, download the application bundle and double-click on it to run it.
-On Windows and Linux machines download the Luscinia.jar file and double-click on it to run it.  
-Both are available from the [releases](https://github.com/rflachlan/Luscinia/releases) page.
-
+1. Go to the [releases](https://github.com/rflachlan/Luscinia/releases) page.
+2. Download the cross-platform installer. This will be labeled something like "Luscinia-2.05.04.15.01.jar". Double-click on this and follow instructions.
+3. Alternatively:
+   i. On Macs, download the application bundle directly.
+   ii. On Windows, download the .exe file directly.
+   iii. On all platforms (including Linux), download the Luscinia.jar file.
+  All three files should launch Luscinia by double-clicking. 
