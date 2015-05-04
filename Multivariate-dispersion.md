@@ -8,4 +8,5 @@ Users can set two options for the multivariate dispersion tests, using the **Opt
 
 Several statistics are reported by Luscinia: 
 * A table showing the mean distance to the spatial median within and between groups.
+* The Levene's F-statistic for differences between groups.
 * A p-value for differences between groups.
