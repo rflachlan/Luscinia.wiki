@@ -39,7 +39,7 @@
    * [Hopkins Statistic](Hopkins-statistic)
    * [MRPP](MRPP)
    * [Multivariate Dispersion](Multivariate-dispersion)
-   * [Distance/Nearest Neighbour](Distance-nearest-neighbour)
+   * [Distance/Nearest Neighbour](Distance-nearest-neighbour-functions)
    * [K-Medoids Clustering](K-Medoids)
    * [SNN Density Clustering](SNN-clustering)
    * [Syntactical Clustering](Syntactical-clustering)
