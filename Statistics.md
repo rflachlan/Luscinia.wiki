@@ -26,6 +26,8 @@ In the top-left is a box containing a list of different types of analysis:
 
 **[Syntactical Clustering](Syntactical-Clustering)** clusters data points based on a combination of their similarity, and their syntactical congruence (the algorithm attempts to maximise the entropy-based redundancy of the data-set).
 
+Most of these analyses also have their own **Options** buttons, which provide analysis-specific parameters to set. These are described in detail in the wiki for each analysis.
+
 In the top-right is a list of the different levels over which analyses can be carried out. Not all options are available for all analyses (e.g. **Syntactical clustering** only applies to **Elements** or **Syllables**), and the **Element** level of analysis will not be selectable if the Time-warping analysis employed the **Stitch syllables** option. **Elements**, **Syllables**, **Songs** and **Individuals** are described elsewhere. A **Syllable transition** is defined as a pair of neighbouring syllables (phrases) within a song. Analysing songs at the Syllable transition level can therefore reveal details about the syntactical structure of songs.
 
 In the bottom half of the window, there are a range of options and parameter settings for these different analyses. _In the future, these are likely to be wrapped up in to a tidier UI._
@@ -37,19 +39,5 @@ In the bottom half of the window, there are a range of options and parameter set
 **Use syllable transitions for song distance** uses transition dissimilarity scores to calculate overall song dissimilarities. The alternative is to use syllable dissimilarity scores.
 
 **Cycle at end of song** for some species, the beginnings and ends of song motifs are not clearly delineated, and provide little information. In such cases, it may be desirable to examine all possible alignments of two songs. If this option is selected, Luscinia will consider each syllable of one song as the start point, and attempt to align with the other song. The alternative is to only consider the sequence of syllables as it was produced. 
-
-**Population comparison** enables various Population level comparisons in song structure.
-
-**Number of dimensions for NMDS** NMDS ordinates the dissimilarity matrix into a predetermined number of Euclidean dimensions. You can set the number of dimensions here. If the number is equal or greater than the number of data points, n, Luscinia will only consider up to n-1 dimensions.
-
-**Maximum and Minimum K-Medoid Clusters** K-medoid clustering, like K-means, requires the user to set a predefined range of the number of clusters (k) to consider. Here you can set a range of values (inclusive).
-
-**SNN k, MinPts, EPS** sets the parameters for the SNN analysis. Up to k clusters are considered. All points with an SNN density greater than MinPts are considered core points. All non-core points that are not within a radius of EPS of a core point are discarded (regarded as noise points).
-
-**Maximum K syntax clusters** gives the number of clusters considered in the Syntactical clustering algorithm (e.g. if 20, all solutions from 2 to 20 clusters inclusive are considered).
-
-**Syntax methods** Markov chain and/or Match length (Suzuki et al. 2008 JASA) entropy measures can be calcualted.
-
-**Dendrogram method** Luscinia implements a range of different agglomerative clustering methods: UPGMA (average-linkage), Ward's method, Complete and Single linkage and flexible Beta (-0.25). 
 
 **Song dist. upper and lower lim. (%)**. In calculating song dissimilarity scores, these parameters are used to add limits to syllable/transition dissimilarities. They are based on the distribution of syllable/transition dissimilarities. If for example, these limits are set to 20 and 5, respectively, all syllable/transition dissimilarities greater than the 20%ile of the syllable dissimilarity distribution are set to the same value, and all dissimilarities less than the 5%ile are set to the same value. This is a reasonable thing to do if you are mostly interested in "how many syllables do two songs have in common".  
