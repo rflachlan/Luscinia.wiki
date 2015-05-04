@@ -4,7 +4,7 @@ In this algorithm, individual data-points in the data-set are chosen as cluster 
 
 This algorithm is computationally demanding and may take some time to complete.
 
-Several options are available to the user, via the **options** button in the[Statistics](Statistics) page:
+Several options are available to the user, via the **options** button in the [Statistics](Statistics) page:
 
 * Maximum k-medoids clusters: the maximum value of k for which clusters are computed
 * Minimum k-medoids clusters: the minimum value of k for which clusters are computed
@@ -18,4 +18,4 @@ Output data are displayed in several ways:
 
 ![K-Medoids chart](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/KMedoidsMDS.png)
 
-In the **MDS display**, you can select K-Medoids (if you have earlier selected K-Medoids as a type of analysis in the **Statistics** window) from the **Labels for...** drop-down list. You can then select the number of clusters to display, k, from the **Number of clusters: ** drop-down. Finally, if you have selected one unit to display its spectrogram sketch, you can also view all other members of the same cluster by clicking on the **Select all within class** button.
+In the **MDS display**, you can select K-Medoids (if you have earlier selected K-Medoids as a type of analysis in the **Statistics** window) from the **Labels for...** drop-down list. You can then select the number of clusters to display, k, from the **Number of clusters:** drop-down. Finally, if you have selected one unit to display its spectrogram sketch, you can also view all other members of the same cluster by clicking on the **Select all within class** button.
