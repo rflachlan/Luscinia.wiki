@@ -1,6 +1,6 @@
 After carrying out either a [Time-Warping Comparison](Time-Warping-Analysis) or a [Multivariate Parametric Comparison](Multivariate-Parameter-Analysis), Luscinia generates a **Dissimilarity Matrix** between either pairs of **Elements**, or (if **Stitch Syllables** had been selected in **Time-warping analysis**) pairs of **Syllables**. These dissimilarity matrices contain values representing the dissimilarity between each pair of **Elements** or **Syllables** in the data-set, and are the basis for further analysis. On the *Statistics Options** screen, you can choose which types of analysis to carry out.
 
-![Statistics Options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/StatisticsOptions2.png)
+![Statistics Options](https://raw.githubusercontent.com/rflachlan/Luscinia/master/Luscinia/images/StatisticsOptions.png)
 
 In the top-left is a box containing a list of different types of analysis:
 
