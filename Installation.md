@@ -8,7 +8,7 @@ Once the JRE is installed, installing Luscinia is extremely simple:
 1. Go to the [releases](https://github.com/rflachlan/Luscinia/releases) page.
 2. Download the cross-platform installer. This will be labeled something like "Luscinia-2.05.04.15.01.jar". Double-click on this and follow instructions.
 3. Alternatively:
-   i. On Macs, download the application bundle directly.
-   ii. On Windows, download the .exe file directly.
-   iii. On all platforms (including Linux), download the Luscinia.jar file.
+   * On Macs, download the application bundle directly.
+   * On Windows, download the .exe file directly.
+   * On all platforms (including Linux), download the Luscinia.jar file.
   All three files should launch Luscinia by double-clicking. 
