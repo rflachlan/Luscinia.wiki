@@ -11,4 +11,5 @@ Once the JRE is installed, installing Luscinia is extremely simple:
    * On Macs, download the application bundle directly.
    * On Windows, download the .exe file directly.
    * On all platforms (including Linux), download the Luscinia.jar file.
+
   All three files should launch Luscinia by double-clicking. 
