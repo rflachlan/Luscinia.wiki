@@ -16,7 +16,9 @@ In the top-left is a box containing a list of different types of analysis:
 
 **[Hopkins Statistic](Hopkins-Statistic)** calculates the Hopkins Statistic of clustering tendency.
 
-**[Multivariate Dispersion](Multivariate-Dispersion)** calculates the Anderson statistic of variation in multivariate dispersion between populations.
+**[MRPP](MRPP)** calculates the multi-response permutation procedure to test differences in the location of different populations, species etc.
+
+**[Multivariate Dispersion](Multivariate-Dispersion)** calculates the Anderson statistic of variation in multivariate dispersion between populations, species, etc.
 
 **[Distance/Nearest Neighbour](Distance-Nearest-Neighbour)**  calculates a variety of statistics about nearest-neighbour distances in the dataset
 
@@ -38,6 +40,8 @@ In the bottom half of the window, there are a range of options and parameter set
 
 **Use syllable transitions for song distance** uses transition dissimilarity scores to calculate overall song dissimilarities. The alternative is to use syllable dissimilarity scores.
 
-**Cycle at end of song** for some species, the beginnings and ends of song motifs are not clearly delineated, and provide little information. In such cases, it may be desirable to examine all possible alignments of two songs. If this option is selected, Luscinia will consider each syllable of one song as the start point, and attempt to align with the other song. The alternative is to only consider the sequence of syllables as it was produced. 
+**Cycle at end of song**. For some species, the beginnings and ends of song motifs are not clearly delineated, and provide little information. In such cases, it may be desirable to examine all possible alignments of two songs. If this option is selected, Luscinia will consider each syllable of one song as the start point, and attempt to align with the other song. The alternative is to only consider the sequence of syllables as it was produced. 
+
+**Find best song matches for individual comparisons**. When the dissimilarity between two **Individuals** is being calculated, this option determines how different **Songs** are compared. In some cases, for each **Song** for one **Individual**, it is desirable to find the most similar **Song** in the list for the second **Individual**. This is what is done if this option is selected. If it is not selected, the mean **Song** dissimilarity is calculated instead over all **Songs** in the list for the second **Individual**. This option may be better if, for example, **Individual**-level comparisons are calculated merely to allow **Multivariate dispersion** or **MRPP** analyses between populations to be carried out.
 
 **Song dist. upper and lower lim. (%)**. In calculating song dissimilarity scores, these parameters are used to add limits to syllable/transition dissimilarities. They are based on the distribution of syllable/transition dissimilarities. If for example, these limits are set to 20 and 5, respectively, all syllable/transition dissimilarities greater than the 20%ile of the syllable dissimilarity distribution are set to the same value, and all dissimilarities less than the 5%ile are set to the same value. This is a reasonable thing to do if you are mostly interested in "how many syllables do two songs have in common".  
