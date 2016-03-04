@@ -1,3 +1,5 @@
+The Spectrogram window includes a range of handy keyboard shortcuts:
+
 p: Play All  
 P: Play Screen  
 o: stop  
