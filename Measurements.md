@@ -8,7 +8,7 @@ To measure syllables, the user clicks once inside the spectrogram (while in syll
 
 The **Mode** button changes the mode from measuring elements to measuring syllables and back again. 
 
-The **Erase** button, when selected, allows you to highlight regions of the spectrogram (this time highlighted in blue), and these areas will then be removed from any measured elements. This allows you to fix mistakes made when highlighting elements.
+The **Erase** check box, when selected, allows you to highlight regions of the spectrogram (this time highlighted in blue), and these areas will then be removed from any measured elements. This allows you to fix mistakes made when highlighting elements.
 
 The **Undo** button undoes what ever element change had been made most recently.
 
