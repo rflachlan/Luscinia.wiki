@@ -19,7 +19,7 @@
    * [Parameters](Parameters)   
    * [Records](Records)   
    * [Appearance](Appearance)
-   * [Keyboard Shortcuts](Keyboard_Shortcuts)
+   * [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 8. [Sound Editor Mode](Sound_Editor_Mode)
 
