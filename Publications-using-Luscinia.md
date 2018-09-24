@@ -1,5 +1,53 @@
 Please let me know if I've left a paper out from the list!
 
+**50) Boogert, Neeltje J., et al.** "Stress hormones, social associations and song learning in zebra finches." Phil. Trans. R. Soc. B 373.1756 (2018): 20170290.
+
+**49) Van Els, Paul, and Heraldo V. Norambuena.** "A revision of species limits in Neotropical pipits Anthus based on multilocus genetic and vocal data." Ibis 160.1 (2018): 158-172.
+
+**48) Lachlan, Robert F., Oliver Ratmann, and Stephen Nowicki.** "Cultural conformity generates extremely stable traditions in bird song." Nature communications 9.1 (2018): 2417.
+
+**47) Roper, Michelle M., Aaron MT Harmer, and Dianne H. Brunton.** "Developmental changes in song production in free-living male and female New Zealand bellbirds." Animal Behaviour 140 (2018): 57-71.
+
+**46) Yandell, David D., et al.** "Geographic patterns of song variation in four species of Malurus fairy‐wrens." Journal of Avian Biology 49.2 (2018): jav-01446.
+
+**45) DuBois, Adrienne L., et al.** "Song is not a reliable signal of general cognitive ability in a songbird." Animal Behaviour 137 (2018): 205-213.
+
+**44) Mathers-Winn, Cedar A., Jenélle L. Dowling, and Michael S. Webster.** "Forest fire reduces dawn singing effort in a passerine bird." Australian Field Ornithology 35 (2018).
+
+**43) Rubow, Janneke, Michael I. Cherry, and Lynda L. Sharpe.** "A comparison of individual distinctiveness in three vocalizations of the dwarf mongoose (Helogale parvula)." Ethology 124.1 (2018): 45-53.
+
+**42) Chakraborty, Mukta, et al.** "Overexpression of human NR2B receptor subunit in LMAN causes stuttering and song sequence changes in adult zebra finches." Scientific Reports7.1 (2017): 942.
+
+**41) Rubow, Janneke, Michael I. Cherry, and Lynda L. Sharpe.** "Dwarf mongooses use sex and identity cues in isolation calls to discriminate between callers." Animal Behaviour 127 (2017): 23-31.
+
+**40) Rubow, Janneke, Michael I. Cherry, and Lynda L. Sharpe.** "Calling for help: dwarf mongoose recruitment calls inform receivers about context and elicit disparate responses." Animal Behaviour 127 (2017): 7-14.
+
+**39) Zachar, Gergely, et al.** "Effect of nucleus accumbens lesions on socially motivated behaviour of young domestic chicks." European Journal of Neuroscience 45.12 (2017): 1606-1612.
+
+**38) Collier, Katie, et al.** "Wild dwarf mongooses produce general alert and predator-specific alarm calls." Behavioral Ecology28.5 (2017): 1293-1301.
+
+**37) Araya-Salas, Marcelo, Grace Smith-Vidaurre, and Michael Webster.** "Assessing the effect of sound file compression and background noise on measures of acoustic signal structure." Bioacoustics (2017): 1-17.
+
+**36) Soha, Jill A., et al.** "Non‐Salient Geographic Variation in Birdsong in a Species That Learns by Improvisation." Ethology 122.4 (2016): 343-353.
+
+**35) McEntee, Jay P., et al.** "Social selection parapatry in Afrotropical sunbirds." Evolution 70.6 (2016): 1307-1321.
+
+**34) Lifjeld, Jan T., et al.** "Species-level divergences in multiple functional traits between the two endemic subspecies of Blue Chaffinches Fringilla teydea in Canary Islands." BMC Zoology1.1 (2016): 4.
+
+**33) Halfwerk, W., et al.** "Sharp acoustic boundaries across an altitudinal avian hybrid zone despite asymmetric introgression." Journal of evolutionary biology 29.7 (2016): 1356-1367.
+
+**32) Nichols, Mark R., and Jessica L. Yorzinski.** "Peahens can differentiate between the antipredator calls of individual conspecifics." Animal behaviour 112 (2016): 23-27.
+
+**31) Ruse, Mareile Große, et al.** "Automated analysis of song structure in complex birdsongs." Animal Behaviour 112 (2016): 39-51.
+
+**30) Krishnan, Anand, and Krishnapriya Tamma.** "Divergent morphological and acoustic traits in sympatric communities of Asian barbets." Royal Society open science 3.8 (2016): 160117.
+
+**29) Lachlan, Robert F., et al.** "Zebra finch song phonology and syntactical structure across populations and continents—a computational comparison." Frontiers in psychology 7 (2016): 980.
+
+**28) Dowling, Jenélle L., Diane Colombelli-Négrel, and Michael S. Webster.** "Kin signatures learned in the egg? Red-backed fairy-wren songs are similar to their mother's in-nest calls and songs." Frontiers in Ecology and Evolution 4 (2016): 48.
+
+**27) Bonada, Jordi, Robert Lachlan, and Merlijn Blaauw.** "Bird Song Synthesis Based on Hidden Markov Models." INTERSPEECH. 2016.
+
 **26) Schwabl, H., Dowling, J., Baldassarre, D.T., Gahr, M., Lindsay, W.R., Webster, M.S.** 2015, Variation in song system anatomy and androgen levels does not correspond to song characteristics in a tropical songbird. Animal Behaviour. http://dx.doi.org/10.1016/j.anbehav.2015.03.006
 
 _Schwabl et al used Luscinia to measure parameters of note structure of red-backed fairy wrens. They found no difference between different phenotypes, song structure and brain (HVC and RA) structure._
