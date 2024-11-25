@@ -1,6 +1,6 @@
 Welcome to the Luscinia wiki!
 
-**News! ** We are holding an online workshop for Luscinia on January 16th and 23rd 2025. Details for registration etc will be [on our lab page](https://www.cuco.group/workshop).
+**News!** We are holding an online workshop for Luscinia on January 16th and 23rd 2025. Details for registration etc will be [on our lab page](https://www.cuco.group/workshop).
 
 Luscinia is software for archiving, measuring, and analysing bioacoustic data, with a particular slant for working with field recordings. 
 On this website, you can find links to download Luscinia, as well as an online manual.
