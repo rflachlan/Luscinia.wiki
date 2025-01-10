@@ -1,5 +1,5 @@
 System Requirements
-Luscinia has been tested on Windows and Mac platforms, but should also work on any other platform for which Java is available. The hard disk requirements are minimal (<20 MB). Luscinia databases can quickly become much larger (>1GB). Luscinia does not require more than 128MB of RAM, but >=2GB is recommended.  
+Luscinia has been tested on Windows and Mac platforms, but should also work on any other platform for which Java is available. The hard disk requirements are minimal (<20 MB). Luscinia databases can quickly become much larger (>1GB). In day to day use >=8GB of RAM is recommended.  
 
 Installing Luscinia
 Luscinia is written in the Java programming language and requires a “Java Runtime Environment” (JRE), a program that interprets java code for that particular platform (you need at least version 1.7, and preferably the most recent version). The JRE can be downloaded for free from www.java.com .
